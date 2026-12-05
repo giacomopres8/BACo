@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ -28.0, 829.0, 360.0, 220.0 ],
+		"rect" : [ 790.0, 546.0, 360.0, 250.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -41,12 +41,60 @@
 		"boxes" : [ 			{
 				"box" : 				{
 					"hidden" : 1,
+					"id" : "obj-24",
+					"maxclass" : "message",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 240.0, 285.0, 106.0, 22.0 ],
+					"text" : "load how_to_baco"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.235294117647059, 0.235294117647059, 0.235294117647059, 1.0 ],
+					"fontface" : 1,
+					"fontsize" : 13.0,
+					"id" : "obj-23",
+					"maxclass" : "textbutton",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"outputmode" : 0,
+					"parameter_enable" : 0,
+					"patching_rect" : [ 30.0, 210.0, 180.0, 21.698114216327667 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 32.0, 210.0, 180.0, 45.0 ],
+					"text" : "tutorial",
+					"texton" : "tutorial",
+					"textoncolor" : [ 0.850980392156863, 0.850980392156863, 0.850980392156863, 1.0 ],
+					"textovercolor" : [ 0.619607843137255, 0.745098039215686, 0.952941176470588, 1.0 ],
+					"usetextovercolor" : 1
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-14",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 233.0, 208.0, 29.0, 22.0 ],
+					"text" : "thru"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"hidden" : 1,
 					"id" : "obj-27",
 					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 165.0, 225.0, 68.0, 22.0 ],
+					"patching_rect" : [ 165.0, 285.0, 68.0, 22.0 ],
 					"text" : "baco.gain~"
 				}
 
@@ -59,7 +107,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 90.0, 225.0, 74.0, 22.0 ],
+					"patching_rect" : [ 90.0, 285.0, 74.0, 22.0 ],
 					"text" : "baco.curve~"
 				}
 
@@ -72,7 +120,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 30.0, 225.0, 65.0, 22.0 ],
+					"patching_rect" : [ 30.0, 285.0, 65.0, 22.0 ],
 					"text" : "baco.rms~"
 				}
 
@@ -85,7 +133,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 30.0, 270.0, 79.0, 22.0 ],
+					"patching_rect" : [ 30.0, 330.0, 79.0, 22.0 ],
 					"text" : "prepend help"
 				}
 
@@ -98,7 +146,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 30.0, 300.0, 51.0, 22.0 ],
+					"patching_rect" : [ 30.0, 360.0, 51.0, 22.0 ],
 					"text" : "pcontrol"
 				}
 
@@ -111,7 +159,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 2,
 					"outlettype" : [ "bang", "bang" ],
-					"patching_rect" : [ 270.0, 255.0, 34.0, 22.0 ],
+					"patching_rect" : [ 360.0, 285.0, 34.0, 22.0 ],
 					"text" : "b 2"
 				}
 
@@ -126,8 +174,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 285.0, 285.0, 272.0, 21.0 ],
-					"text" : "window constrain 360 220 360 220, window exec"
+					"patching_rect" : [ 375.0, 315.0, 272.0, 21.0 ],
+					"text" : "window constrain 360 250 360 250, window exec"
 				}
 
 			}
@@ -206,7 +254,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "bang" ],
-					"patching_rect" : [ 270.0, 225.0, 58.0, 22.0 ],
+					"patching_rect" : [ 360.0, 255.0, 58.0, 22.0 ],
 					"text" : "loadbang"
 				}
 
@@ -219,7 +267,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 270.0, 315.0, 179.0, 22.0 ],
+					"patching_rect" : [ 360.0, 345.0, 179.0, 22.0 ],
 					"text" : "window flags float, window exec"
 				}
 
@@ -232,7 +280,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "" ],
-					"patching_rect" : [ 270.0, 345.0, 67.0, 22.0 ],
+					"patching_rect" : [ 360.0, 375.0, 67.0, 22.0 ],
 					"save" : [ "#N", "thispatcher", ";", "#Q", "end", ";" ],
 					"text" : "thispatcher"
 				}
@@ -379,7 +427,7 @@
 					"mode" : 0,
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 0.0, 39.0, 360.0, 186.0 ],
+					"patching_rect" : [ 0.0, 39.0, 360.0, 213.0 ],
 					"proportion" : 0.5,
 					"saved_attribute_attributes" : 					{
 						"bgfillcolor" : 						{
@@ -429,6 +477,22 @@
 					"destination" : [ "obj-6", 0 ],
 					"hidden" : 1,
 					"source" : [ "obj-21", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-24", 0 ],
+					"hidden" : 1,
+					"source" : [ "obj-23", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-22", 0 ],
+					"hidden" : 1,
+					"source" : [ "obj-24", 0 ]
 				}
 
 			}
@@ -508,6 +572,12 @@
 				"bootpath" : "~/Documents/Max 8/Packages/BACo/code",
 				"patcherrelativepath" : "../code",
 				"type" : "gDSP",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "thru.maxpat",
+				"bootpath" : "C74:/patchers/m4l/Pluggo for Live resources/patches",
+				"type" : "JSON",
 				"implicit" : 1
 			}
  ],

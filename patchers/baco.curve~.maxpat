@@ -88,7 +88,7 @@
 			}
 , 			{
 				"box" : 				{
-					"comment" : "",
+					"comment" : "(signal)",
 					"id" : "obj-3",
 					"index" : 1,
 					"maxclass" : "outlet",

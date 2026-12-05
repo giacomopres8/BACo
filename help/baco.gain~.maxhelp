@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 34.0, 106.0, 1354.0, 1029.0 ],
+		"rect" : [ 134.0, 178.0, 1011.0, 613.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -57,7 +57,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 34.0, 132.0, 1354.0, 1003.0 ],
+						"rect" : [ 134.0, 204.0, 1011.0, 587.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -87,6 +87,22 @@
 						"showontab" : 1,
 						"assistshowspatchername" : 0,
 						"boxes" : [ 							{
+								"box" : 								{
+									"bgcolor" : [ 0.960784, 0.827451, 0.156863, 1.0 ],
+									"fontface" : 1,
+									"fontsize" : 13.0,
+									"id" : "obj-14",
+									"maxclass" : "comment",
+									"numinlets" : 1,
+									"numoutlets" : 0,
+									"patching_rect" : [ 155.0, 352.0, 204.0, 21.0 ],
+									"text" : "work in progress",
+									"textcolor" : [ 0.92549, 0.364706, 0.341176, 1.0 ],
+									"textjustification" : 1
+								}
+
+							}
+, 							{
 								"box" : 								{
 									"fontname" : "Times New Roman",
 									"fontsize" : 14.0,
@@ -167,7 +183,6 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 30.0, 120.0, 600.0, 38.0 ],
-									"presentation_linecount" : 2,
 									"text" : "The baco.gain~ abstractions applies the desired attack and release to the desired gain.\nThe new target gain (g_target) is obtained with the formulae:",
 									"textcolor" : [ 0.0, 0.0, 0.0, 1.0 ]
 								}
@@ -372,7 +387,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 1354.0, 1003.0 ],
+						"rect" : [ 0.0, 26.0, 1011.0, 587.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 13.0,

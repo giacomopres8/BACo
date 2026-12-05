@@ -46,8 +46,8 @@
 		</attribute>
 	</attributelist>
 	<seealsolist>
-		<seealso name="o.average~"/>
-		<seealso name="o.curve~"/>
-		<seealso name="o.gain~"/>
+		<seealso name="average~"/>
+		<seealso name="baco.curve~"/>
+		<seealso name="baco.gain~"/>
 	</seealsolist>
 </c74object>

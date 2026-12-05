@@ -60,7 +60,7 @@
 		</attribute>
 	</attributelist>
 	<seealsolist>
-		<seealso name="baco.rms"/>
+		<seealso name="baco.rms~"/>
 		<seealso name="baco.gain~"/>
 	</seealsolist>
 </c74object>

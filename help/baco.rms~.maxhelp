@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 230.0, 391.0, 894.0, 552.0 ],
+		"rect" : [ 134.0, 178.0, 894.0, 552.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -368,7 +368,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 230.0, 417.0, 894.0, 526.0 ],
+						"rect" : [ 0.0, 26.0, 894.0, 526.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -407,7 +407,6 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 390.0, 156.0, 239.0, 53.0 ],
-									"presentation_linecount" : 3,
 									"text" : "- N is the analysis window in samples;\n- x is the current sample value;\n- k is",
 									"textcolor" : [ 0.0, 0.0, 0.0, 1.0 ]
 								}
@@ -655,7 +654,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 894.0, 526.0 ],
+						"rect" : [ 134.0, 204.0, 894.0, 526.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 13.0,
